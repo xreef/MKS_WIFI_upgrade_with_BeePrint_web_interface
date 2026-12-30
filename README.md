@@ -42,4 +42,8 @@ I add a Web Socket protocol to manage the communication via Web interface, and I
 
 ![](resources/MKS-WiFi-BeePrint-interface-of-my-FlyingBear-Ghost-5-1024x619.jpg?raw=true)
 
-To prevent speculation over my work I realease all in CC BY NC ND <a rel="license" href="http://creativecommons.org/licenses/by-nc-nd/3.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/3.0/88x31.png"></a>
+### License & Contributions
+
+To prevent commercial speculation over my work while allowing community bugfixes, Pull Requests, and non-commercial sharing, this project is released under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License ([CC BY-NC-SA 4.0](LICENSE.md))**. See [CONTRIBUTING.md](CONTRIBUTING.md) for Pull Request guidelines and the Contributor License Agreement.
+
+<a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a>
